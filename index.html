@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>THUNDER X VOICE STUDIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">TX</div>
+      <div><p class="eyebrow">CREATOR WORKSPACE</p><h1>THUNDER X <span>VOICE STUDIO</span></h1></div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR CREATIVE STUDIO</p>
+      <h2>Apni video. Apni awaaz. <em>Apna style.</em></h2>
+      <p>Video preview aur voice script ek hi jagah taiyar karein.</p>
+    </section>
+
+    <section class="panel">
+      <h3>01 · Video upload</h3>
+      <label class="upload" for="videoFile"><span class="upload-icon">＋</span><strong>Video select karein</strong><small>MP4, MOV ya WebM</small></label>
+      <input id="videoFile" type="file" accept="video/*" hidden>
+      <video id="videoPreview" controls playsinline hidden></video>
+      <p id="videoName" class="hint">Abhi koi video select nahi ki gayi.</p>
+    </section>
+
+    <section class="panel">
+      <h3>02 · Voice script</h3>
+      <label for="script">Apna dialogue likhein</label>
+      <textarea id="script" rows="5" placeholder="Yahan apna dialogue type karein..."></textarea>
+      <div class="controls">
+        <div><label for="voice">Available device voice</label><select id="voice"><option value="">Default voice</option></select></div>
+        <div><label for="speed">Speed <span id="speedValue">1.0x</span></label><input id="speed" type="range" min="0.6" max="1.5" step="0.1" value="1"></div>
+      </div>
+      <div class="actions"><button id="previewVoice" class="primary">▶ Voice preview</button><button id="stopVoice" class="secondary">■ Stop</button></div>
+      <p class="hint">Yeh filhaal aapke device/browser ki available speech voice ka preview hai.</p>
+    </section>
+
+    <section class="panel">
+      <h3>03 · My voice profile</h3>
+      <div class="coming"><strong>Personal AI voice clone</strong><span>Backend connection abhi setup hona baaki hai.</span></div>
+      <p class="hint">Aage chal kar aap apni awaaz record/upload karke permission confirm karenge. Profile save hone ke baad text se dobara recording ki zaroorat nahi hogi.</p>
+    </section>
+
+    <footer>THUNDER X VOICE STUDIO <span>· BUILDING IN PROGRESS</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
